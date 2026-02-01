@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Webpage</title>
+</head>
+<body>
+
+<h1 style="color:red; background:purple; text-decoration:underline;">
+  Welcome to Ronash webpage
+</h1>
+
+<p style="color:purple; background:red;">
+  THIS IS MY FIRST WEBPAGE.
+</p>
+
+
+<!-- Hidden paragraph that will show message -->
+<p id="text" style="display:none;">From the moment I met you, my world has felt brighter, softer, and full of laughter. Your smile has this magical way of melting away all my worries, and your laugh is like music I never want to stop hearing. I love the way you think, the little ways you notice things, and the kindness that shines from your heart—it inspires me every day to be better. Every moment with you feels like a beautiful dream I never want to wake up from. You make ordinary days feel like adventures, and even the simplest things—just talking, laughing, or sitting quietly—become the most special memories with you. I love how your eyes sparkle when you’re excited, how your hugs feel like home, and how your presence alone brings warmth into my life. You are my favorite hello, my hardest goodbye, my secret happy place, and the reason I believe in magic and love. Being with you makes me feel alive in ways I never imagined, and even when we’re apart, thinking of you fills my heart with joy. You are my little miracle, my inspiration, my favorite story, and the one I want to share every tomorrow with. No words are enough to express how much you mean to me, but I hope you always know that my heart is yours, today, tomorrow, and forever. You are my sunshine, my rainbow after the storm, my calm in chaos, and my endless happiness. Thank you for being you, for trusting me, for laughing with me, and for letting me love you. You are everything I didn’t even know I was looking for, and more than I ever hoped for in a person. I adore every little thing about you, from your quirks to your kindness, from your laughter to your dreams. You are beautiful, inside and out, and I promise to always try to make you feel as loved, special, and magical as you make me feel every single day.</p> 
+
+<input type="text" id="name" placeholder="Enter your name">
+
+<br><br>
+
+<button onclick="showMessage()">Click here my dear</button>
+
+<script>
+  function showMessage() {
+    let name = document.getElementById("name").value;
+    let textElement = document.getElementById("text");
+
+    if (name.toLowerCase() === "ronashsritika") {
+      // Show the original <p> text
+      textElement.style.display = "block";
+      textElement.style.color = "black"; // optional: keep original color
+    } else {
+      // Show wrong message
+      textElement.innerHTML = "incorrect ❌";
+      textElement.style.display = "block";
+      textElement.style.color = "red";
+    }
+  }
+</script>
+
+</body>
+</html>
